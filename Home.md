@@ -1,4 +1,4 @@
 Welcome to the Kestrel wiki!
 
 * [File Formats](FileFormats)
-* Filesystems, Filing Systems, or [On Device Structures](OnDeviceStructures)
+* [On Device Structures](OnDeviceStructures) (aka filesystems, filing systems, et. al.)
