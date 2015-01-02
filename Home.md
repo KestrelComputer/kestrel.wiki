@@ -1,4 +1,4 @@
 Welcome to the kestrel wiki!
 
-* Encyclopedia of [File Formats](FileFormats)
-
+* [File Formats](FileFormats)
+* Filesystems, Filing Systems, or [On Device Structures](OnDeviceStructures)
