@@ -1,4 +1,4 @@
-### Executable File, STS/1
+### Executable File, STS/K2 V1
 
 Expressed in BNF-like form:
 
