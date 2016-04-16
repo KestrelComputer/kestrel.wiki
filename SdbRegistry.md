@@ -1,6 +1,6 @@
 # Device Families
 
-Device IDs are always written in hexadecimal.  All device IDs are scoped by the Kestrel-3 project's vendor ID of `$ABCDABCDABCDABCD`.
+Device IDs are always written in hexadecimal.  All device IDs are scoped by the Kestrel-3 project's vendor ID of `$C0C21E6D3B1EDF88`.
 
 |Device  |Type        |Description|
 |:------:|:-----------|:----------|
