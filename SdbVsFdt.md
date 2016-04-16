@@ -1,7 +1,3 @@
-# Kestrel SDB Registry
-
-## SDB versus FDT
-
 I'm only one person, making a home-made, open-sourced computer design for myself.  There are, however, literally hundreds of FPGA development boards that *someone* out there may want to port Kestrel to.  It's easy enough to update the system firmware (currently, a Forth interpreter with very minimal hardware requirements) to run on any new environment.  But, what if they want to run a more sophisticated operating system?  Even keeping with the stock Forth firmware, what if someone wants to publish a program that can, for example, take advantage of color if it's available?  Or sound?
 
 We need a way to describe the configuration of a Kestrel product without imbuing a sense of dread on the maintainer, but with enough detail that configuration-sensitive software can take advantage of the information.  Two standards exist to address this specific problem: [Flattened Device Tree](http://devicetree.org) and [Self-Describing Bus](http://www.ohwr.org/projects/sdb/wiki).
