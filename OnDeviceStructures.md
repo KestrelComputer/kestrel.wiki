@@ -14,7 +14,7 @@ Today, SL5 is a read-write capable filing system.  It has received compatible ex
 
 SL5's primary purpose is to get the Kestrel-2 platform to be minimally self-hosting.  It's expected that reads from storage will far out-number writes.  Since SL5 remains optimized for read-only access, its on-device structure is thus very simple.
 
-**Note.** It is explicitly a *non-goal* that SL5 be *fast*, or even *efficient.*  It must only be functionally sufficient, if even not correct.
+**Note.** It is explicitly a *non-goal* that SL5 be *fast*, *efficient*, or *robust* against failures.  It must only be functionally sufficient, even if not exactly correct.
 
 Sectors 0 and 1 hold a 1024-byte bootstrap program.  Together, these two sectors serve the same purpose as the MBR in a disk formatted for use with IBM PC-compatible computers.  The primary exception being, of course, there is no partition table.  It's assumed that SL5 will reside inside a GUID Partition Table (GPT) if desired; otherwise, it assumes flat access to the storage medium.
 
