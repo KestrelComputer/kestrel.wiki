@@ -1,4 +1,4 @@
-### Structure Layout 5 (SL5; STS/K2 V1)
+### Structure Layout 5 (SL5; STS/K2 V1, STS/K2 V2, FSE/L, FSE/DX)
 
 SL5 once was a read-only filing system intended to help bootstrap STS into a usable, self-hosting operating system.
 Four previous iterations of the SL-family of filing systems once existed;
